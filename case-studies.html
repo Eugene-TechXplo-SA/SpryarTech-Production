@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en-ZA">
 <head>
-<!-- @include partials/head.html {"title": "Case Studies | Spryar Tech", "description": "Selected infrastructure engineering, asset management, data engineering and GIS projects delivered by Spryar Tech.", "path": "case-studies.html", "robots": "noindex, follow"} -->
+<!-- @include partials/head.html {"title": "Case Studies | Spryar Tech", "description": "Case studies: the PIC collateral management system (R3tn+ portfolio), City of Ekurhuleni R150bn+ insurance asset register, Debswana and Transnet valuations, Eskom and more.", "path": "case-studies.html", "robots": "noindex, follow"} -->
 </head>
 <body data-page="case-studies">
 
@@ -9,36 +9,192 @@
 
 <main>
 
-<!-- @include partials/page-hero.html {"crumb": "Case Studies", "eyebrow": "Case studies", "title": "Work that holds up", "title2": "under load.", "sub": "Selected projects across infrastructure engineering, asset management, data engineering and GIS.", "image": "/images/hero-case-studies.jpg'), url('/images/global-reach-map.jpg", "pos": "50% 50%", "path": "case-studies.html"} -->
+<!-- @include partials/page-hero.html {"crumb": "Case Studies", "eyebrow": "Case studies", "title": "Work that holds up", "title2": "to audit.", "sub": "32 engagements since 2018: collateral and insurance for lenders and insurers, audit-ready valuations, and engineering condition assessments.", "image": "/images/hero-case-studies.jpg'), url('/images/global-reach-map.jpg", "pos": "50% 50%", "path": "case-studies.html"} -->
+
+<!-- ================= Headline numbers ================= -->
+<section class="section" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="stats" style="margin-top:0">
+      <div class="stat reveal"><div class="num"><span data-count="32">0</span></div><p>Engagements since 2018</p></div>
+      <div class="stat reveal"><div class="num">R<span data-count="3">0</span>tn+</div><p>Largest portfolio, at the PIC</p></div>
+      <div class="stat reveal"><div class="num"><span data-count="15">0</span></div><p>Sectors served</p></div>
+      <div class="stat reveal"><div class="num"><span data-count="8">0</span>+ yrs</div><p>Longest client relationship</p></div>
+    </div>
+  </div>
+</section>
 
 <!-- ================= Case studies =================
-     Template cards: replace titles, client lines and links with real projects. -->
+     Source: "Spryar Tech Company Experience and Case Studies 2026 October". -->
 <section class="section" id="articles">
   <div class="wrap">
     <div class="filters" role="toolbar" aria-label="Filter case studies">
       <button class="chip active" data-filter="all">All</button>
-      <button class="chip" data-filter="infrastructure-engineering">Infrastructure Engineering</button>
-      <button class="chip" data-filter="physical-asset-management">Asset Management</button>
-      <button class="chip" data-filter="data-engineering">Data Engineering</button>
-      <button class="chip" data-filter="gis-spatial-analytics">GIS &amp; Spatial</button>
+      <button class="chip" data-filter="collateral">Collateral management</button>
+      <button class="chip" data-filter="insurance">Insurance</button>
+      <button class="chip" data-filter="valuation">Asset valuation</button>
+      <button class="chip" data-filter="engineering">Engineering &amp; condition</button>
+      <button class="chip" data-filter="data">Data &amp; software</button>
     </div>
     <div class="post-grid">
-      <article class="post featured" data-cat="gis-spatial-analytics">
-        <div class="ph photo" style="background-image:url('/images/case-01.jpg'), url('/images/services-infrastructure-engineering.jpg')"></div>
+      <article class="post case featured" id="pic" data-cat="collateral data">
+        <div class="ph photo" style="background-image:url('/images/case-pic-union-buildings.jpg'), url('/images/cta-skyline.jpg')"></div>
         <div class="txt">
-          <div class="tag mono"><span>Featured · GIS &amp; Spatial Analytics</span><span>Sector</span></div>
-          <h3>Featured case study title</h3>
-          <p>Short summary of the challenge, what the team delivered across engineering, data and GIS, and the measurable result.</p>
-          <a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+        <div class="tag mono"><span>Featured · Collateral management</span><span>2025 – ongoing</span></div>
+        <div class="case-stat"><b>R3tn+</b><span class="mono">portfolio covered · system live</span></div>
+        <h3>PIC collateral management system</h3>
+        <p class="case-meta">Public Investment Corporation · appointed directly</p>
+        <p class="case-sum">A live system that shows the PIC, at any time, whether the physical collateral behind each investee loan still covers what is owed.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>The PIC needed to see, at any time, whether the physical collateral behind each investee loan still covers the outstanding balance, and to track each investee against its contract terms.</p>
+            <span class="mono">What we did</span><ul><li>Real-time verification and valuation of physical collateral</li><li>Loan portfolio and contract-term management per investee</li><li>Repayment tracking against collateral value</li><li>Flags loans where collateral falls below the outstanding balance</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">The system is live, giving the PIC one view of collateral cover across its investee loan portfolio.</p>
+          </div>
+        </details>
         </div>
       </article>
-      <article class="post" data-cat="infrastructure-engineering"><div class="ph photo" style="background-image:url('/images/case-02.jpg'), url('/images/hero-site-rebar.jpg')"></div><div class="tag mono"><span>Infrastructure Engineering</span><span>Sector</span></div><h3>Case study title 01</h3><p>Client name · Location · Year</p><a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></article>
-      <article class="post" data-cat="physical-asset-management"><div class="ph photo" style="background-image:url('/images/case-03.jpg'), url('/images/services-asset-management.jpg')"></div><div class="tag mono"><span>Physical Asset Management</span><span>Sector</span></div><h3>Case study title 02</h3><p>Client name · Location · Year</p><a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></article>
-      <article class="post" data-cat="gis-spatial-analytics"><div class="ph photo" style="background-image:url('/images/case-04.jpg'), url('/images/services-gis-analytics.jpg')"></div><div class="tag mono"><span>GIS &amp; Spatial Analytics</span><span>Sector</span></div><h3>Case study title 03</h3><p>Client name · Location · Year</p><a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></article>
-      <article class="post" data-cat="data-engineering"><div class="ph photo" style="background-image:url('/images/case-05.jpg'), url('/images/stats-bg.jpg')"></div><div class="tag mono"><span>Data Engineering</span><span>Sector</span></div><h3>Case study title 04</h3><p>Client name · Location · Year</p><a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></article>
-      <article class="post" data-cat="infrastructure-engineering"><div class="ph photo" style="background-image:url('/images/case-06.jpg'), url('/images/about-people-closeup.jpg')"></div><div class="tag mono"><span>Infrastructure Engineering</span><span>Sector</span></div><h3>Case study title 05</h3><p>Client name · Location · Year</p><a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></article>
-      <article class="post" data-cat="physical-asset-management"><div class="ph photo" style="background-image:url('/images/case-07.jpg'), url('/images/about-fabrication.jpg')"></div><div class="tag mono"><span>Physical Asset Management</span><span>Sector</span></div><h3>Case study title 06</h3><p>Client name · Location · Year</p><a class="text-link" href="#">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></article>
+      <article class="post case" data-cat="insurance valuation">
+        <div class="ph photo" style="background-image:url('/images/industry-government.jpg')"></div>
+        <div class="tag mono"><span>Insurance asset register</span><span>2024 – ongoing</span></div>
+        <div class="case-stat"><b>R150bn+</b><span class="mono">non-motor assets on the register</span></div>
+        <h3>City of Ekurhuleni insurance asset register</h3>
+        <p class="case-meta">City of Ekurhuleni · appointed by Maksure Risk Solutions, the City’s broker</p>
+        <p class="case-sum">One reliable register of buildings, substations and water infrastructure, valued at current replacement cost so the City can insure them properly.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>To insure its non-motor assets properly, the City needed one reliable register showing what each asset is, where it sits and what it would cost to replace.</p>
+            <span class="mono">What we did</span><ul><li>Identified, verified and geolocated assets across three classes</li><li>Valued assets at current replacement cost (CRC)</li><li>Compiled financial data for insurance and audit reporting</li><li>Built a standardised register with data governance protocols</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">A revised insurance asset register with correct values. The broker reappointed Spryar Tech for a second phase, now under way.</p>
+          </div>
+        </details>
+      </article>
+      <article class="post case" data-cat="collateral">
+        <div class="ph photo" style="background-image:url('/images/about-fabrication.jpg')"></div>
+        <div class="tag mono"><span>Collateral asset data</span><span>2026 – 2029</span></div>
+        <div class="case-stat"><b>3-year</b><span class="mono">panel appointment</span></div>
+        <h3>IDC collateral asset data panel</h3>
+        <p class="case-meta">Industrial Development Corporation · panel appointment</p>
+        <p class="case-sum">Appointed to the IDC’s Panel of Asset Tagging and Data Management for Collateral Assets.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>The IDC needs accurate, current data on the physical assets that secure its development-finance lending.</p>
+            <span class="mono">What we did</span><ul><li>Tagging of collateral assets</li><li>Management of collateral asset data</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">On the IDC panel for three years, to 2029.</p>
+          </div>
+        </details>
+      </article>
+      <article class="post case" data-cat="valuation insurance">
+        <div class="ph photo" style="background-image:url('/images/industry-mining.jpg')"></div>
+        <div class="tag mono"><span>Mining valuation</span><span>Aug – Nov 2023</span></div>
+        <div class="case-stat"><b>BWP 16.5bn</b><span class="mono">of mining assets (≈ R20bn)</span></div>
+        <h3>Debswana Diamonds plant and equipment valuation</h3>
+        <p class="case-meta">Debswana, Botswana · appointed by HubInvest</p>
+        <p class="case-sum">A standards-compliant valuation of plant and equipment across four mining operations, done in four months.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>Debswana needed a standards-compliant valuation of the plant and equipment at Cut 7, Cut 8, Cut 9 and Orapa, completed within four months.</p>
+            <span class="mono">What we did</span><ul><li>Valued plant and equipment at all four operations</li><li>Built condition models for the asset base</li><li>Prepared valuation calculations to applicable industry standards</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">Revised and updated asset values for insurance reporting, delivered on deadline.</p>
+          </div>
+        </details>
+      </article>
+      <article class="post case" data-cat="valuation">
+        <div class="ph photo" style="background-image:url('/images/case-transnet-durban-port.jpg'), url('/images/hero-cranes-sunset.jpg')"></div>
+        <div class="tag mono"><span>Fair value modelling</span><span>2025 – 2028</span></div>
+        <div class="case-stat"><b>Clean audit</b><span class="mono">on the asset valuation</span></div>
+        <h3>Transnet port terminal asset valuation</h3>
+        <p class="case-meta">Transnet port terminals · appointed directly</p>
+        <p class="case-sum">Fair value models for port terminal assets that stood up to audit, under a multi-year appointment.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>Transnet’s port terminal assets had to be carried at fair value in its financial statements, with a valuation that stands up to audit.</p>
+            <span class="mono">What we did</span><ul><li>Physically verified port terminal assets</li><li>Assessed condition and remaining useful life</li><li>Built fair value models using the Cost Approach</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">A clean audit outcome, within a multi-year appointment that runs to 2028.</p>
+          </div>
+        </details>
+      </article>
+      <article class="post case" data-cat="valuation engineering">
+        <div class="ph photo" style="background-image:url('/images/case-02.jpg'), url('/images/industry-energy.jpg')"></div>
+        <div class="tag mono"><span>Power utility</span><span>2022 &amp; 2026</span></div>
+        <div class="case-stat"><b>Audit cleared</b><span class="mono">on Eskom Distribution useful lives</span></div>
+        <h3>Eskom useful-life modelling and regulatory asset base valuation</h3>
+        <p class="case-meta">Eskom · appointed by EY</p>
+        <p class="case-sum">Condition and useful-life modelling that cleared Eskom Distribution’s audit findings, followed by the current valuation of Eskom’s regulatory asset base.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>In 2022 Eskom Distribution faced audit findings on the useful lives of its assets. In 2026 Eskom needed its regulatory asset base valued.</p>
+            <span class="mono">What we did</span><ul><li>Assessed asset condition and modelled remaining useful lives (2022)</li><li>Gave technical support to Eskom Distribution through the audit</li><li>Valuing the regulatory asset base, with technical assessment and functional modelling (2026)</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">The 2022 audit issues were cleared with Eskom’s auditors. The regulatory asset base valuation is due for completion in December 2026.</p>
+          </div>
+        </details>
+      </article>
+      <article class="post case" data-cat="engineering">
+        <div class="ph photo" style="background-image:url('/images/case-kzn-damaged-classroom.jpg'), url('/images/hero-asset-inspection.jpg')"></div>
+        <div class="tag mono"><span>Condition assessment</span><span>2022</span></div>
+        <div class="case-stat"><b>150+</b><span class="mono">schools assessed in about two months</span></div>
+        <h3>Assessing flood-damaged schools in KwaZulu-Natal</h3>
+        <p class="case-meta">Department of Basic Education, KZN · appointed by NECT via Ditiro Investments</p>
+        <p class="case-sum">After the floods, a costed repair plan and a priority order for every damaged school, delivered in about two months.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>After the floods, the Department needed to know quickly what each damaged school required, what repairs would cost and which schools to fix first.</p>
+            <span class="mono">What we did</span><ul><li>Multi-disciplinary condition assessments at over 150 schools</li><li>Worked with civil, electrical and mechanical engineers and quantity surveyors</li><li>Elemental cost estimates and remedial plans for each site</li><li>Digital data capture and reporting software</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">A report for every school, aligned to the Education Facilities Management System, with condition ratings, repair costs and a priority order.</p>
+          </div>
+        </details>
+      </article>
+      <article class="post case" id="liberty" data-cat="data">
+        <div class="ph photo" style="background-image:url('/images/sandton-city-towers-1.webp'), url('/images/services-data-engineering.jpg')"></div>
+        <div class="tag mono"><span>Data and cloud</span><span>2018 – ongoing</span></div>
+        <div class="case-stat"><b>8+ years</b><span class="mono">under a Master Services Agreement</span></div>
+        <h3>Liberty Holdings data, architecture and cloud</h3>
+        <p class="case-meta">Liberty Holdings · Master Services Agreement</p>
+        <p class="case-sum">Business analysis, enterprise architecture and cloud data platforms on Snowflake, Denodo and Azure.</p>
+        <details class="case-more">
+          <summary class="text-link">Read case study <svg viewBox="0 0 16 16"><path d="M2 8h12M9 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></summary>
+          <div class="case-body">
+            <span class="mono">Challenge</span><p>Liberty needed a long-term partner to plan and deliver data and systems change, from business analysis through to cloud data platforms.</p>
+            <span class="mono">What we did</span><ul><li>Business analysis and business process re-engineering</li><li>Enterprise architecture and system and solution design</li><li>Data management and data warehousing</li><li>Cloud services on Snowflake, Denodo and Microsoft Azure</li></ul>
+            <span class="mono">Outcome</span><p class="case-outcome">Retained for more than eight years, the longest client relationship in Spryar Tech’s portfolio.</p>
+          </div>
+        </details>
+      </article>
     </div>
+    <p class="photo-credit mono">Transnet photo: <a href="https://commons.wikimedia.org/wiki/File:Durban_container_port_(24747434937).jpg" target="_blank" rel="noopener">Container terminal at the Port of Durban</a>, Media Club, <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>.</p>
+  </div>
+</section>
+
+<!-- ================= More engagements ================= -->
+<section class="section dark">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Track record</span>
+        <h2>More of our<br><span class="muted">recent work.</span></h2>
+      </div>
+      <p class="lede muted">Municipalities, utilities, mines, manufacturers and lenders, in South Africa and across the region: Botswana, Eswatini and Ghana.</p>
+    </div>
+    <ul class="more-list">
+      <li class="reveal"><span class="mono yr">2022</span><div><h3>Six municipalities</h3><p>Electricity, water and sanitation audits and GRAP asset registers for six municipalities in four provinces</p></div><span class="mono via">Via Zutari, for the DBSA</span></li>
+      <li class="reveal"><span class="mono yr">2026</span><div><h3>Joe Gqabi District Municipality</h3><p>Asset valuation · R7bn in assets</p></div><span class="mono via">Via Lateral Unison</span></li>
+      <li class="reveal"><span class="mono yr">2026</span><div><h3>Midvaal Water</h3><p>Asset register creation, verification, valuation and technical assessment</p></div><span class="mono via">Via Lateral Unison</span></li>
+      <li class="reveal"><span class="mono yr">2025</span><div><h3>SARB Cash Centres</h3><p>Project management of condition assessment, remedial actions and execution planning</p></div><span class="mono via">With value tech engineering</span></li>
+      <li class="reveal"><span class="mono yr">2024</span><div><h3>HBIS Group / PMC Palabora</h3><p>Maturity assessment of the mine’s asset management system</p></div><span class="mono via">Via Optimal Asset Management</span></li>
+      <li class="reveal"><span class="mono yr">2023</span><div><h3>KSD TVET College</h3><p>Asset verification and rollout of our own Pyed Piper (PPAM) asset system, run by trained college staff</p></div><span class="mono via">Via KnM Erifin</span></li>
+      <li class="reveal"><span class="mono yr">2022</span><div><h3>Exxaro / Cennergy</h3><p>Wind farm technical assessment and valuation</p></div><span class="mono via">Direct</span></li>
+      <li class="reveal"><span class="mono yr">2021</span><div><h3>INSA Manufacturing</h3><p>Tagging, verification and valuation · R375m, 10,000+ assets</p></div><span class="mono via">Via Hlengwa Brothers</span></li>
+      <li class="reveal"><span class="mono yr">2021</span><div><h3>North West University</h3><p>Engineering, condition assessment and maintenance costing across 3 campuses</p></div><span class="mono via">Via Lelomso</span></li>
+      <li class="reveal"><span class="mono yr">2021</span><div><h3>Gold Coast Refinery, Accra, Ghana</h3><p>Valuation of refinery assets</p></div><span class="mono via">Via Impulse Accountants</span></li>
+      <li class="reveal"><span class="mono yr">2018</span><div><h3>Eswatini Railways</h3><p>Asset register, infrastructure condition assessment and valuation</p></div><span class="mono via">Via ALCM</span></li>
+      <li class="reveal"><span class="mono yr">2018</span><div><h3>ERWAT</h3><p>Maintenance plans for all wastewater treatment assets</p></div><span class="mono via">Via Zutari</span></li>
+    </ul>
   </div>
 </section>
 

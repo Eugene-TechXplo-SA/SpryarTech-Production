@@ -434,7 +434,7 @@
     chips.forEach(chip => chip.addEventListener('click', () => {
       const f = chip.dataset.filter;
       chips.forEach(c => c.classList.toggle('active', c === chip));
-      posts.forEach(p => (p.hidden = f !== 'all' && p.dataset.cat !== f));
+      posts.forEach(p => (p.hidden = f !== 'all' && !p.dataset.cat.split(' ').includes(f)));
     }));
   }
 
@@ -505,19 +505,19 @@
     { t: 'Services', u: 'services.html', s: 'Four disciplines, one integrated capability.' },
     { t: 'Infrastructure Engineering', u: 'services.html#infrastructure-engineering', s: 'Mechanical, electrical, civil, chemical, mining and renewable energy engineering. SHERQ, EPCM, CAD, commissioning, project management.' },
     { t: 'Physical Asset Management & Valuation', u: 'services.html#physical-asset-management', s: 'Asset valuation, inspection, condition analysis, risk assessment, maintenance planning, compliance and decommissioning.' },
-    { t: 'Data, AI & Software Engineering', u: 'services.html#data-engineering', s: 'Financial services, AI, machine learning, software, cloud architecture, Snowflake accredited partner, pipelines, Java, Microsoft Cloud, AWS, fintech.' },
-    { t: 'Our software', u: 'index.html#software', s: 'In-house asset management software for physical assets and financial assets. Request a demo.' },
+    { t: 'Data, AI & Software Engineering', u: 'services.html#data-engineering', s: 'Collateral management systems, insurance asset data, financial services, AI, machine learning, software, cloud architecture, Snowflake accredited partner, pipelines, Java, Microsoft Cloud, AWS, fintech.' },
+    { t: 'Our software', u: 'index.html#software', s: 'Our own asset management software and models: physical asset registers and valuation, and collateral management, live at the PIC.' },
     { t: 'GIS & Spatial Analytics', u: 'services.html#gis-spatial-analytics', s: 'Geospatial mapping, risk and hazard modelling, location intelligence, weather integration, web GIS dashboards.' },
     { t: 'Industries', u: 'industries.html', s: 'Sector expertise across asset-heavy, high-stakes industries.' },
     { t: 'Energy & Utilities', u: 'industries.html#energy-utilities', s: 'Substations, networks, outage risk modelling, utility compliance.' },
     { t: 'Transport & Logistics', u: 'industries.html#transport-logistics', s: 'Road, rail, corridors, fleet and route risk mapping.' },
     { t: 'Government & Public Infrastructure', u: 'industries.html#government-public-infrastructure', s: 'Municipal asset registers, public works, condition audits.' },
-    { t: 'Financial Services', u: 'industries.html#financial-services', s: 'Fintech data architecture, Snowflake warehousing, governed pipelines.' },
+    { t: 'Financial Services', u: 'industries.html#financial-services', s: 'Collateral management, PIC collateral system, insurance asset registers, replacement values, sums insured, claims engineering.' },
     { t: 'Mining & Industrial', u: 'industries.html#mining-industrial', s: 'Heavy asset condition assessment, dispersed sites, maintenance planning.' },
     { t: 'Telecommunications & ICT', u: 'industries.html#telecommunications-ict', s: 'Tower and network inspection, network footprint mapping.' },
-    { t: 'Case studies', u: 'case-studies.html', s: 'Selected projects across engineering, asset management, data and GIS.' },
+    { t: 'Case studies', u: 'case-studies.html', s: 'PIC collateral management, City of Ekurhuleni insurance register, Debswana, Transnet, Eskom, KZN schools, IDC, Liberty.' },
     { t: 'CSI', u: 'csi.html', s: 'Corporate social investment: STEM education, enterprise development, community.' },
-    { t: 'Careers', u: 'careers.html', s: 'Open roles, graduates and interns. Engineers, data engineers, GIS analysts.' },
+    { t: 'Careers', u: 'careers.html', s: 'Send your CV. Engineers, asset and valuation specialists, GIS analysts, data engineers, graduates and interns.' },
     { t: 'Privacy statement', u: 'privacy.html', s: 'POPIA, personal information, cookies, your rights, Information Officer, data protection.' },
     { t: 'Contact us', u: 'contact.html', s: '11th Floor, Sandton City Towers, Cnr 5th St & Rivonia Road. 087 265 6818. info@spryartech.co.za' },
   ];

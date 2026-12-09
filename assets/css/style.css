@@ -154,17 +154,6 @@ p { margin: 0; }
 /* =========================================================
    Header
    ========================================================= */
-.topbar {
-  background: var(--ink); color: var(--muted-light);
-  border-bottom: 1px solid var(--line-light);
-}
-.topbar .wrap { display: flex; justify-content: space-between; align-items: center; height: 38px; gap: 16px; }
-.topbar .mono { font-size: 11px; }
-.topbar a:hover { color: var(--text-light); }
-.topbar .status { display: inline-flex; align-items: center; gap: 8px; }
-.topbar .status i { width: 6px; height: 6px; border-radius: 50%; background: #5fd38d; box-shadow: 0 0 0 0 rgba(95,211,141,.6); animation: pulse 2.2s infinite; }
-@keyframes pulse { 70% { box-shadow: 0 0 0 8px rgba(95,211,141,0); } 100% { box-shadow: 0 0 0 0 rgba(95,211,141,0); } }
-
 .site-header {
   position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50;
   background: rgba(15,22,20,0.82);
@@ -769,7 +758,6 @@ section { position: relative; }
   .clients { grid-template-columns: 1fr; gap: 24px; }
 }
 @media (max-width: 720px) {
-  .topbar { display: none; }
   /* phones: same as desktop, reeds cover the left half and the right half stays sharp */
   .flutes { --glass-w: 46% !important; }
   .hero { --glass-edge: 46%; }
@@ -1117,4 +1105,47 @@ section { position: relative; }
 @media (max-width: 1100px) {
   .legal-grid { grid-template-columns: 1fr; }
   .legal-toc { position: static; }
+}
+
+/* =========================================================
+   Case studies (stat-led cards) · track record list · careers CV block
+   ========================================================= */
+.post.case { min-height: 0; }
+.post.case.featured h3 { font-size: clamp(28px, 2.8vw, 40px); }
+.post.case.featured .case-sum { font-size: 17px; max-width: 52ch; }
+.post.case.featured .ph { min-height: 420px; }
+.case-stat { display: flex; flex-direction: column; gap: 6px; padding: 8px 0 4px; }
+.case-stat b { font-family: var(--font-display); font-weight: 600; font-size: clamp(38px, 4vw, 56px); letter-spacing: -0.04em; line-height: 1; color: var(--ink); }
+.case-stat b::after { content: ""; display: block; width: 32px; height: 3px; margin-top: 12px; background: var(--signal); }
+.case-stat .mono { font-size: 11px; color: var(--muted-dark); }
+.post.case p.case-meta { font-size: 11px; }
+.post.case p.case-sum { font-family: inherit; font-size: 15px; letter-spacing: 0; text-transform: none; color: inherit; line-height: 1.55; }
+.case-more { margin-top: auto; }
+.photo-credit { margin-top: 16px; font-size: 10px; color: var(--muted-dark); }
+.photo-credit a { text-decoration: underline; }
+.case-more summary { list-style: none; cursor: pointer; display: inline-flex; }
+.case-more summary::-webkit-details-marker { display: none; }
+.case-more[open] summary svg { transform: rotate(90deg); }
+.case-body { display: flex; flex-direction: column; gap: 8px; padding-top: 18px; }
+.case-body .mono { font-size: 10px; color: #8a6a00; margin-top: 8px; }
+.post.case .case-body p, .case-body li { font-family: inherit; font-size: 14px; letter-spacing: 0; text-transform: none; line-height: 1.55; color: var(--muted-dark); }
+.case-body ul { padding-left: 18px; display: flex; flex-direction: column; gap: 4px; }
+.post.case .case-body .case-outcome { color: var(--ink); font-weight: 600; }
+
+.more-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line-light); }
+.more-list li { display: grid; grid-template-columns: 90px 1fr 220px; gap: 24px; align-items: baseline; padding: 22px 0; border-bottom: 1px solid var(--line-light); }
+.more-list h3 { font-size: clamp(18px, 1.6vw, 22px); letter-spacing: -0.02em; }
+.more-list p { color: var(--muted-light); margin-top: 6px; font-size: 15px; }
+.more-list .yr { color: var(--signal); }
+.more-list .via { color: var(--muted-light); text-align: right; font-size: 11px; }
+
+.cv-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 64px); }
+.cv-block > .mono { color: var(--signal); }
+.dark .ticks li { border-color: var(--line-light); }
+
+@media (max-width: 720px) {
+  .more-list li { grid-template-columns: 1fr; gap: 6px; }
+  .more-list .via { text-align: left; }
+  .cv-grid { grid-template-columns: 1fr; }
+  .post.case.featured .ph { min-height: 240px; }
 }
