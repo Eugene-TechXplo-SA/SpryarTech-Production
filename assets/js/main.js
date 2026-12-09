@@ -506,7 +506,7 @@
     { t: 'Infrastructure Engineering', u: 'services.html#infrastructure-engineering', s: 'Mechanical, electrical, civil, chemical, mining and renewable energy engineering. SHERQ, EPCM, CAD, commissioning, project management.' },
     { t: 'Physical Asset Management & Valuation', u: 'services.html#physical-asset-management', s: 'Asset valuation, inspection, condition analysis, risk assessment, maintenance planning, compliance and decommissioning.' },
     { t: 'Data, AI & Software Engineering', u: 'services.html#data-engineering', s: 'Collateral management systems, insurance asset data, financial services, AI, machine learning, software, cloud architecture, Snowflake accredited partner, pipelines, Java, Microsoft Cloud, AWS, fintech.' },
-    { t: 'Our software', u: 'index.html#software', s: 'Our own asset management software and models: physical asset registers and valuation, and collateral management, live at the PIC.' },
+    { t: 'Our software', u: 'index.html#software', s: 'Proprietary asset management software and models for physical assets and collateral management, live at the PIC.' },
     { t: 'GIS & Spatial Analytics', u: 'services.html#gis-spatial-analytics', s: 'Geospatial mapping, risk and hazard modelling, location intelligence, weather integration, web GIS dashboards.' },
     { t: 'Industries', u: 'industries.html', s: 'Sector expertise across asset-heavy, high-stakes industries.' },
     { t: 'Energy & Utilities', u: 'industries.html#energy-utilities', s: 'Substations, networks, outage risk modelling, utility compliance.' },
