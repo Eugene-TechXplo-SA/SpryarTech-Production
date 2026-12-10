@@ -499,23 +499,25 @@
   const SEARCH_INDEX = [
     { t: 'Home', u: 'index.html', s: 'Spryar Tech — Beyond Technology. Infrastructure engineering, asset management, data engineering and GIS from one accountable team.' },
     { t: 'About us', u: 'about.html', s: 'A leader in physical asset management, technology solutions and advisory services in Sandton, South Africa.' },
-    { t: 'Our team', u: 'about.html#team', s: 'Herbert Zulu, Chief Executive Officer. Andile Gwebu, Head: Asset Management. Thulani Tshabalala, Head: GIS & Spatial Modelling.' },
-    { t: 'Clients & professional affiliations', u: 'about.html#clients', s: 'Eskom, Transnet, DBSA, IDC, Exxaro, EY, PepsiCo, PIC, Debswana, STANLIB, City of Ekurhuleni, SANParks, ERWAT. ECSA, CESA, SAAMA, WPiAM, ASA.' },
+    { t: 'Our team', u: 'about.html#team', s: 'Herbert Zulu, Chief Executive Officer. Andile Gwebu PrEng AM(MTS) CAMA, Technical Director: Physical Asset Management and Engineering. Dr. Thulani Tshabalala, PhD, Technical Director: GIS and Data Analytics.' },
+    { t: 'Clients & professional affiliations', u: 'about.html#clients', s: 'Eskom, Transnet, DBSA, IDC, Exxaro, EY, PepsiCo, Public Investment Corporation, Midvaal Water, Debswana, STANLIB, City of Ekurhuleni, SANParks, ERWAT. ECSA, CESA, SAAMA, WPiAM, ASA.' },
     { t: 'Asset lifecycle', u: 'about.html', s: 'Creation, insurance, operation, maintenance, decommissioning and disposal.' },
     { t: 'Services', u: 'services.html', s: 'Four disciplines, one integrated capability.' },
     { t: 'Infrastructure Engineering', u: 'services.html#infrastructure-engineering', s: 'Mechanical, electrical, civil, chemical, mining and renewable energy engineering. SHERQ, EPCM, CAD, commissioning, project management.' },
     { t: 'Physical Asset Management & Valuation', u: 'services.html#physical-asset-management', s: 'Asset valuation, inspection, condition analysis, risk assessment, maintenance planning, compliance and decommissioning.' },
     { t: 'Data, AI & Software Engineering', u: 'services.html#data-engineering', s: 'Collateral management systems, insurance asset data, financial services, AI, machine learning, software, cloud architecture, Snowflake accredited partner, pipelines, Java, Microsoft Cloud, AWS, fintech.' },
     { t: 'Our software', u: 'index.html#software', s: 'Proprietary asset management software and models for physical assets and collateral management, live at the PIC.' },
+    { t: 'Request a demo', u: 'index.html#demo', s: 'Book a demo of our physical asset management and collateral management software platforms.' },
+    { t: 'Standards', u: 'services.html#standards', s: 'ISO 55000 aligned asset management, International Valuation Standards Council (IVSC) guidelines, Cities Infrastructure Delivery and Management System (CIDMS).' },
     { t: 'GIS & Spatial Analytics', u: 'services.html#gis-spatial-analytics', s: 'Geospatial mapping, risk and hazard modelling, location intelligence, weather integration, web GIS dashboards.' },
     { t: 'Industries', u: 'industries.html', s: 'Sector expertise across asset-heavy, high-stakes industries.' },
     { t: 'Energy & Utilities', u: 'industries.html#energy-utilities', s: 'Substations, networks, outage risk modelling, utility compliance.' },
     { t: 'Transport & Logistics', u: 'industries.html#transport-logistics', s: 'Road, rail, corridors, fleet and route risk mapping.' },
     { t: 'Government & Public Infrastructure', u: 'industries.html#government-public-infrastructure', s: 'Municipal asset registers, public works, condition audits.' },
-    { t: 'Financial Services', u: 'industries.html#financial-services', s: 'Collateral management, PIC collateral system, insurance asset registers, replacement values, sums insured, claims engineering.' },
+    { t: 'Financial Services', u: 'industries.html#financial-services', s: 'Collateral management, PIC collateral system, insurance asset registers, replacement values, sums insured, claims engineering, investment and wealth management operations software.' },
     { t: 'Mining & Industrial', u: 'industries.html#mining-industrial', s: 'Heavy asset condition assessment, dispersed sites, maintenance planning.' },
     { t: 'Telecommunications & ICT', u: 'industries.html#telecommunications-ict', s: 'Tower and network inspection, network footprint mapping.' },
-    { t: 'Case studies', u: 'case-studies.html', s: 'PIC collateral management, City of Ekurhuleni insurance register, Debswana, Transnet, Eskom, KZN schools, IDC, Liberty.' },
+    { t: 'Case studies', u: 'case-studies.html', s: 'PIC collateral management, Eskom regulatory asset base valuation, Transnet, IDC, Debswana, City of Ekurhuleni insurance register, KZN schools, Liberty.' },
     { t: 'CSI', u: 'csi.html', s: 'Corporate social investment: STEM education, enterprise development, community.' },
     { t: 'Careers', u: 'careers.html', s: 'Send your CV. Engineers, asset and valuation specialists, GIS analysts, data engineers, graduates and interns.' },
     { t: 'Privacy statement', u: 'privacy.html', s: 'POPIA, personal information, cookies, your rights, Information Officer, data protection.' },
@@ -595,11 +597,48 @@
   $$('.overlay').forEach(o => o.addEventListener('click', e => { if (e.target === o) closeAll(); }));
   addEventListener('keydown', e => { if (e.key === 'Escape') closeAll(); });
 
+  /* ---------- Floating labels on selects (contact + demo forms) ---------- */
+  $$('.form select').forEach(s => s.addEventListener('change', () => s.classList.toggle('has-value', !!s.value)));
+
+  /* ---------- Demo request form (front-end only; opens the visitor's email client) ---------- */
+  const demo = $('#demoForm');
+  if (demo) {
+    demo.addEventListener('submit', e => {
+      e.preventDefault();
+      const v = name => (demo.elements[name]?.value || '').trim();
+      const name = v('name'), org = v('org'), email = v('email'), message = v('message');
+      $('.form-success', demo)?.remove();
+      const msg = document.createElement('div');
+      msg.className = 'form-success';
+      msg.setAttribute('role', 'status');
+      if (!name || !org || !/^\S+@\S+\.\S+$/.test(email) || !message) {
+        msg.textContent = 'Please add your name, organisation, a valid email address and what you would like the demo to cover.';
+        demo.appendChild(msg);
+        return;
+      }
+      const subject = `Demo request from ${name} (${org})`;
+      const details = [
+        `Name: ${name}`, `Organisation: ${org}`, v('role') && `Job title: ${v('role')}`, `Email: ${email}`,
+        v('phone') && `Phone: ${v('phone')}`, v('platform') && `Platform: ${v('platform')}`,
+        v('format') && `Demo format: ${v('format')}`, v('when') && `Preferred dates or times: ${v('when')}`,
+      ].filter(Boolean);
+      const body = `${details.join('\n')}\n\nWhat the demo should cover:\n${message}`;
+      location.href = `mailto:${demo.dataset.mailto}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      // mailto silently does nothing when no email app is set up, so always offer a fallback.
+      msg.innerHTML = `Thanks, ${name.replace(/[<>&"]/g, '')}. Your email app should open with the request ready to send. If it didn't, email it to <a href="mailto:${demo.dataset.mailto}" style="text-decoration:underline">${demo.dataset.mailto}</a> or call <a href="tel:+27872656818" style="text-decoration:underline">087 265 6818</a>. <button type="button" class="text-link" data-copy style="background:none;border:0;padding:0;margin-left:6px;text-decoration:underline">Copy request</button>`;
+      $('[data-copy]', msg).addEventListener('click', ev => {
+        const b = ev.currentTarget;
+        navigator.clipboard?.writeText(`To: ${demo.dataset.mailto}\nSubject: ${subject}\n\n${body}`)
+          .then(() => { b.textContent = 'Copied'; }, () => { b.textContent = 'Copy failed'; });
+      });
+      demo.appendChild(msg);
+    });
+  }
+
   /* ---------- Contact form (front-end only; wire to your backend) ---------- */
   const form = $('#contactForm');
   if (form) {
     const sel = $('#f-service');
-    sel.addEventListener('change', () => sel.classList.toggle('has-value', !!sel.value));
     // preselect a service from ?service=… (links on the services page)
     const wanted = new URLSearchParams(location.search).get('service');
     if (wanted) {
