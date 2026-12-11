@@ -500,7 +500,7 @@
     { t: 'Home', u: 'index.html', s: 'Spryar Tech — Beyond Technology. Infrastructure engineering, asset management, data engineering and GIS from one accountable team.' },
     { t: 'About us', u: 'about.html', s: 'A leader in physical asset management, technology solutions and advisory services in Sandton, South Africa.' },
     { t: 'Our team', u: 'about.html#team', s: 'Herbert Zulu, Chief Executive Officer. Andile Gwebu PrEng AM(MTS) CAMA, Technical Director: Physical Asset Management and Engineering. Dr. Thulani Tshabalala, PhD, Technical Director: GIS and Data Analytics.' },
-    { t: 'Clients & professional affiliations', u: 'about.html#clients', s: 'Eskom, Transnet, DBSA, IDC, Exxaro, EY, PepsiCo, Public Investment Corporation, Midvaal Water, Debswana, STANLIB, City of Ekurhuleni, SANParks, ERWAT. ECSA, CESA, SAAMA, WPiAM, ASA. B-BBEE Level 1 contributor.' },
+    { t: 'Clients & professional affiliations', u: 'about.html#clients', s: 'Eskom, Transnet, DBSA, IDC, Exxaro, EY, PepsiCo, Public Investment Corporation, Midvaal Water, Debswana, STANLIB, City of Ekurhuleni, SANParks, ERWAT, World Bank Group. ECSA, CESA, SAAMA, WPiAM, ASA. B-BBEE Level 1 contributor.' },
     { t: 'B-BBEE status', u: 'about.html', s: 'Spryar Tech is a Level 1 B-BBEE contributor.' },
     { t: 'Asset lifecycle', u: 'about.html', s: 'Creation, insurance, operation, maintenance, decommissioning and disposal.' },
     { t: 'Services', u: 'services.html', s: 'Four disciplines, one integrated capability.' },
